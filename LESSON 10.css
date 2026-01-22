@@ -1,0 +1,142 @@
+*{
+    margin: 0%;
+}
+.start img{
+    margin-left: 30px;
+}
+.pink{
+    color: rgb(255, 68, 99);
+}
+.menu{
+    display: flex;
+    gap: 10%;
+}
+.start{
+    margin-top: 30px;
+    display: flex;
+    gap: 60%;
+    padding-bottom: 30px;
+    border-bottom: 3px solid lightgray;
+}
+.all{
+    margin-left: 30px;
+    display: flex;
+    gap: 30%;
+}
+.left button{
+    color: white;
+    background-color: rgb(255, 68, 99);
+    border-radius: 10%;
+    padding: 10px;
+}
+.left{
+    margin-top: 80px;
+}
+.chek{
+    margin-top: 30px;
+    background-color: #edf7fa;
+    padding: 30px;
+    display: flex;
+    gap: 60%;
+}
+.btn1{
+    padding: 10px;
+    background-color: transparent;
+    color: rgb(255, 68, 99);
+    border: 3px solid rgb(255, 68, 99);
+}
+.btn2{
+    padding: 10px;
+    background-color: white;
+    border: 1px solid gray;
+}
+.box{
+    margin-left: 30px;
+    padding-bottom: 40px;
+    margin-bottom: 10px;
+    width: 482px;
+    height: 600px;
+    box-shadow: 0px 0px 10px black;
+}
+.box3{
+    margin-top: 20px;
+}
+.center{
+    display: flex;
+    justify-content: center;
+}
+.txt3{
+    margin-top: 40px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    display: flex;
+    gap: 60%;
+}
+.data{
+    color: gray;
+}
+.bottom{
+    display: flex;
+    gap: 5%;
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+.txt5{
+    color: rgb(46, 46, 46);
+}
+.one{
+    display: flex;
+    gap: 2%;
+    margin-bottom: 30px;
+}
+.two{
+    
+    display: flex;
+    gap: 2%;
+}
+.login{
+    margin-bottom: 20px;
+    background-color: rgb(255, 68, 99);
+    text-align: center;
+    width: 80%;
+    margin-left: 10%;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.login h2{
+    color: white;
+}
+.bttn1{
+    border: 1px solid lightgray;
+    color: lightgray;
+    background-color: transparent;
+    padding: 10px;
+    padding-right: 70px;
+}
+.bttn2{
+    border: 3px solid white;
+    color: white;
+    background-color: transparent;
+    padding: 10px;
+}
+.bttn{
+    margin-top: 20px;
+}
+.finish img{
+    margin-left: 30px;
+}
+.finish{
+    padding-top: 20px;
+    background-color: black;
+    margin-top: 30px;
+    display: flex;
+    gap: 30%;
+    padding-bottom: 30px;
+    border-bottom: 3px solid lightgray;
+}
+.w{
+    color: white;
+}
+.img{
+    justify-content: space-between;
+}

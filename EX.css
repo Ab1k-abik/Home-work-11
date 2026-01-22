@@ -1,0 +1,120 @@
+        *{
+            margin: 0%;
+        }
+        #jkl{
+            display: flex;
+            gap: 2%;
+            border-bottom: 1px solid lightgray;
+            padding-bottom: 10px;
+        }
+        .cvb{
+            margin-top: 100px;
+            display: flex;
+            gap: 3%;
+        }
+        .wer1{
+            display: flex; 
+            gap: 1%;
+        }
+        .wer2{
+            padding-bottom: 100px;
+            border-bottom: 1px solid lightgray;
+            display: flex; 
+            gap: 1%;
+        }
+        .wer1 img{
+            width: 230px;
+        }
+        .wer2 img{
+            width: 230px;
+        }
+        .red{
+            margin-top: 10px;
+        }
+        .re{
+            margin-top: 10px;
+            margin-left: 130px;
+        }
+        .red h3{
+            font-weight: lighter;
+            text-align: center;
+        }
+        .red p{
+            padding-top: 30px;
+            text-align: center;
+        }
+        .re h3{
+            font-size: 20px;
+            font-weight: lighter;
+            text-align: center;
+        }
+        .re p{
+            padding-top: 30px;
+            text-align: center;
+        }
+        h1{
+            padding: 100px 0px 30px 400px;
+            font-style: 20px;
+            font-weight: lighter;
+        }
+        #wqe{
+            margin-left: 250px;  
+            width: 700px;  
+        }
+        #h2{
+            text-align:center;
+            padding-top: 10px;
+            padding-bottom: 20px;
+        }
+        .sa{
+            font-style: 20px;
+            text-align: center;
+            margin-bottom: 10px;
+            font-style: 13px;
+        }
+        .as{
+            font-style: 20px;
+            text-align: center;
+            margin-top: 10px;
+            font-size: 13px;
+            padding-bottom: 100px;
+            border-bottom: 1px solid lightgray;
+        }
+        #u{
+            font-size: 15px;
+            margin-left: 90px;
+        }
+        #i{
+            font-size: 15px;
+            margin-left: 90px;
+            font-weight: 10px; 
+        }
+        #o{
+            font-size: 13px;
+        }
+        #jkl img{
+            width: 45px;
+        }
+        #kl img{
+            width: 45px;
+        }
+        #kl{
+            display: flex;
+            gap: 2%;
+            margin-top: 10px;
+        }
+        .l{
+            background-color: black;
+            color: white; 
+            display: inline;
+            padding-left: 5px;
+            padding-right: 5px;
+        }
+        .m{
+            background-color: gray;
+            color: white;
+            display: inline;
+            padding-left: 5px;
+            padding-right: 5px;
+
+        }

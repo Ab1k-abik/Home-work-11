@@ -1,0 +1,32 @@
+.all{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4,130px);
+    grid-template-rows: repeat(3,100px);
+}
+.gs{
+    background-color: chartreuse;
+    grid-row-start: 1;
+    grid-row-end: 4;
+}
+.gt{
+    background-color: chartreuse;
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+.rt{
+    background-color: red; 
+}
+.ge{
+    background-color: chartreuse;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+.y1{
+    background-color: rgb(255, 200, 0);
+}
+.r1{
+    background-color: red;
+}

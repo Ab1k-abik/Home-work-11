@@ -1,0 +1,52 @@
+*{
+    margin: 0%;
+}
+h1,h2,h3,h4,h5,h6,p,label{
+    font-family:sans-serif;
+    font-weight: 100;
+}
+span{
+    font-family: sans-serif;
+    font-weight: 700;
+}
+.h1a{
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    gap: 90%;
+}
+.button{
+    background-color: #000;
+    border: none;
+}
+a{
+    color: #fff;
+    font-size: 30px;
+    text-decoration: none;
+}
+.button:hover{
+    background-color: #fff;
+}
+a:hover{
+    color: #000;
+}
+p{
+    padding: 20px;
+}
+input{
+    margin: 20px;
+    padding: 10px 1200px 10px 10px;
+}
+.data{
+    padding: 10px 1250px 10px 10px;
+}
+#button{
+    padding: 10px;
+    margin: 20px;
+    border: none;
+    background-color: #fff;
+}
+#button:hover{
+    background-color: #ddd;
+}

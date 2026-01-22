@@ -1,0 +1,126 @@
+*{
+    margin: 0%;
+}
+body{
+    background-color: #EBF0FF;
+    margin-left: 200px;
+}
+h1,h2,h3,h4,h5,h6,span,p,label{
+    font-family: sans-serif;
+}
+.start{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 100px;
+}
+.menu{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.btn{
+    border-radius: 50px;
+    border: 1px orange solid;
+    padding: 10px;
+    background-color: orange;
+}
+.start img{
+    margin-right: 55%
+}
+.TOP span{
+    color: blue;
+}
+.TOP h1{
+    font-size: 45px;
+    margin-bottom: 50px;
+}
+.gray{
+    color: gray;
+}
+.SMS{
+    display: flex;
+    gap:3%;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 500px;
+    margin-top: 25px;
+}
+.TOP{
+    display: flex;
+    margin-bottom: 100px;
+}
+.center{
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    width: 90%;
+    padding: 30px;
+    gap: 10%;
+    margin-bottom: 100px;
+}
+.box{
+    display: flex;
+    gap: 3%;
+}
+.center2{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.logo{
+    display: flex;
+    gap: 10%;
+    justify-content: center;
+}
+.V{
+    margin-top: 30px;
+    width: 88px;
+    height: 72px;
+}
+.botton{
+    display: flex;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+.form{
+    padding-left: 20px;
+    background-color: white;
+    border-radius: 10px;
+    width: 45%;
+    height: 500px;
+}
+.form h1{
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.form p{
+    margin-bottom: 50px;
+}
+input{
+    background-color: #EBF0FF;
+    border: 1px solid #e4e9f7;
+    border-radius: 5px;
+    padding: 5px;
+    padding-right: 300px;
+    margin-top: 5px;
+}
+.btn2{
+    background-color: blue;
+    color: white;
+    padding: 10px 50px;
+    border: 1px blue;
+    border-radius: 50px;
+    
+}
+.finish{
+    padding-top: 30px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    border-top: 1px solid gray;
+    width: 85%;
+}
+.finish img{
+    margin-right: 55%
+}

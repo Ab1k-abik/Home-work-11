@@ -1,0 +1,121 @@
+*{
+    margin: 0%;
+}
+.TOP{
+    background-color: black;
+    text-align: center;
+}
+.btn1{
+    background-color: gray;
+    color: white;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.TOP h4,.txt{
+    color: white;
+}
+.TOP h4{
+    padding-top: 40px;
+    margin-bottom: 20px;
+}
+.Menu{
+    display: flex;
+    margin-top: 30px;
+    border-bottom: 3px solid lightgray;
+}
+.box1{
+    box-shadow: 0px 0px 5px black;
+    width: 500px;
+    height: 500px;
+    margin: 15px;
+}
+.box1 p,.h2{
+    text-align: center;
+}
+.box1 img{
+    margin-left: 130px;
+}
+.box2{
+    box-shadow: 0px 0px 5px black;
+    width: 500px;
+    height: 500px;
+    margin: 15px;
+}
+.box2 p,.h2{
+    text-align: center;
+}
+.box2 img{
+    margin-left: 130px;
+}
+.box3{
+    box-shadow: 0px 0px 5px black;
+    width: 500px;
+    height: 500px;
+    margin: 15px;
+}
+.box3 p,.h2{
+    text-align: center;
+}
+.box3 img{
+    margin-left: 120px;
+}
+.class{
+    padding-bottom: 10px;
+    border-bottom: 3px solid lightgray;
+}
+.txt2{
+    padding: 10px;
+    text-align: center;
+}
+.txt3{
+    display: flex;
+}
+.Red{
+    background-color: red;
+    color: white;
+    width: 18%;
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.Blue{
+    background-color: blue;
+    color: white;
+    width: 18%;
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.BlueGrey{
+    background-color: gray;
+    color: white;
+    width: 18%;
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.Teal{
+    background-color: teal;
+    color: white;
+    width: 18%;
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.Yellow{
+    background-color: yellow;
+    color: black;
+    width: 18%;
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.Orange{
+    background-color: orange;
+    color: black;
+    width: 18%;
+    padding-left: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}

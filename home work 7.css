@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+}
+body{
+    background-color: blue;
+    color: white;
+    padding: 50px 200px;
+}
+input{
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+select{
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+.sel{
+    width: 150px;
+}
+.num{
+    width: 30px;
+}
+.box1{
+    padding-left: 100px;
+}
+.box2{
+    padding-left: 115px;
+}
+.box3{
+    padding-left: 120px;
+}
+.box4{
+    padding-left: 120px;
+}
+.box5{
+    padding-left: 113px;
+}
+.box6{
+    padding-left: 95px;
+}
+.box7{
+    padding-left: 25px;
+}
+fieldset{
+    width: 500px;
+}

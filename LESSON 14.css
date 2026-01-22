@@ -1,0 +1,54 @@
+*{
+    margin: 0%;
+}
+h1,h2,h3,h4,h5,h6,span,p,label{
+    font-family: "Raleway",sans-serif;
+}
+.all{
+    background-image: url(https://www.w3schools.com/w3images/onepage_restaurant.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100vh;
+    width: 98%;
+    height: 94vh;
+    padding-left: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+button{
+    display: block;
+    margin-bottom: 10px;
+    background-color: black;
+    border: none;
+    padding: 7px 10px 7px 10px;
+}
+.a{
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+}
+button:hover{
+    background-color: #fff;
+}
+.a:hover{
+    color: #000;
+}
+.logo{
+    color: #fff;
+    text-align: center;
+    margin-top: 265px;
+    font-size: 70px;
+}
+.p{
+    font-weight: 100;
+    color: #fff;
+}
+#a{
+    color: #fff;
+}
+.link{
+    display: flex;
+    gap: 7px;
+}
+.h6{
+    margin-top: 200px;
+}

@@ -1,0 +1,19 @@
+*{
+    margin: 0px;
+}
+.all{
+    width: 100%;
+    height: 100;
+    background-image: url(./forestbridge.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100% 50%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px;
+}
+.txt{
+    align-self: center;
+}

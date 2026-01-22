@@ -1,0 +1,78 @@
+.menu{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 3px solid gray;
+    width: 600px;
+    margin-left: 400px;
+    margin-bottom: 20px;
+}
+#g{
+    color: gray;
+}
+.txt{
+    margin-left: 400px;
+    display: flex;
+    justify-content: space-between;
+    width: 600px;
+}
+.txt img{
+    width: 68px;
+    height: 17px;
+    padding-top: 50px;
+}
+.txt p{
+    padding-top:30px;
+}
+.img{
+    margin-left: 400px;
+    width: 600px;
+    height: 300px;
+}
+.about{
+    padding-top: 30px;
+    text-align: center;
+    margin-top: 50px;
+    background-color: whitesmoke;
+    padding-bottom: 30px;
+}
+.skill{
+    text-align: center;
+}
+.skill h1{
+    padding: 20px;
+}
+.skill p{
+    padding-bottom: 20px;
+}
+.program{
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    margin-left: 300px;
+}
+.center{
+    text-align: center;
+    background-color: whitesmoke;
+    padding-top: 20px;
+}
+.center img{
+    padding-bottom: 50px;
+}
+.bottom{
+    margin-top: 30px;
+    text-align: center;
+}
+.bottom button{
+    border-radius: 25%;
+    background-color: black;
+    color: white;
+    padding: 5px 0px;
+}
+.pg{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+    width: 300px;
+    margin-left: 560px;
+}
